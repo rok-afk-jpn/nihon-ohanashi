@@ -1,0 +1,8 @@
+# TWA (Trusted Web Activity) / Bubblewrap build artifacts - never commit these.
+android/
+*.apk
+*.aab
+*.keystore
+*.jks
+twa-manifest.json
+build/

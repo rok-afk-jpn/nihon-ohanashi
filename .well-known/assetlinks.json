@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "jp.rokafk.nihonohanashi",
+        "sha256_cert_fingerprints": ["8E:38:82:3A:0A:9E:B7:5C:8B:56:82:A5:EB:34:F7:EA:3D:CF:A3:45:19:27:44:B4:BD:9A:87:59:E7:BA:4A:F4"]
+      }
+    }]
