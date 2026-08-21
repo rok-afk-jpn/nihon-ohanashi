@@ -2,7 +2,7 @@
    方式: ネット優先、オフライン時はキャッシュ(network-first, cache fallback)
    更新手順: アプリを更新したら下の CACHE_VERSION を上げること */
 
-const CACHE_VERSION = 'ohanashi-v1';
+const CACHE_VERSION = 'ohanashi-v2';
 const PRECACHE = [
   './',
   './index.html',
